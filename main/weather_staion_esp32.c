@@ -247,11 +247,6 @@ static void oled_print(const char *str) {
     }
 }
 
-// ================== FONT 5x8 ==================
-// (samo dio, ASCII 32-127 + ° i %)
-// Basic ASCII 5x8 font (samo 32-127)
-// 5x8 ASCII font za OLED (32-127 + ° i %)
-
 
 // ================== BME280 kalibracija ==================
 typedef struct {
